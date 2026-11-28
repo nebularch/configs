@@ -12,7 +12,7 @@
         },
         {
             "label": "Logout",
-            "action": "hyprctl dispatch exit 0",
+            "action": "hyprctl eval 'hl.dispatch(hl.dsp.exit())'",
             "text": "Logout"
         },
         {
